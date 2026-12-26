@@ -44,7 +44,7 @@ date: git Last Modified
           </h2>
           <p class="project-source">{{ project.source | escape }}</p>
           <p class="project-summary">{{ project.summary | escape }}</p>
-          <p class="project-description">{{ project.description | escape }}</p>
+          <p class="project-description">{{ project.description | escape }}{% if project.report_url %} <a href="{{ project.report_url | escape }}" class="linkbody">Live dashboard</a>.{% endif %}</p>
           <ul class="tag-list" aria-label="Technologies">
 {%- for tag in project.tags %}
             <li class="tag">{{ tag | escape }}</li>
