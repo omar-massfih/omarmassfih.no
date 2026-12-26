@@ -1,5 +1,21 @@
 [
   {
+    "name": "Dataplatform",
+    "summary": "Oslo medallion pipeline for Bysykkel trips and open weather.",
+    "description": "dlt lands and loads source manifests into Postgres; dbt builds staging, marts, and reporting tables. Airflow orchestrates ingestion and transforms; Superset serves the public dashboard below.",
+    "tags": [
+      "Python",
+      "dlt",
+      "dbt",
+      "Airflow",
+      "PostgreSQL",
+      "Superset"
+    ],
+    "url": "https://superset.omarmassfih.no/superset/dashboard/bysykkel-weather/?standalone=1",
+    "source": "reporting",
+    "draft": false
+  },
+  {
     "name": "omarmassfih.no",
     "summary": "Personal website for projects, technical notes and CV.",
     "description": "An Eleventy frontend that publishes technical notes and connects to a FastAPI backend for search and chat.",
