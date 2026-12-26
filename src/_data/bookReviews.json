@@ -46,7 +46,7 @@
     "genre": "Data",
     "cover": "/bilder/books/data-pipelines-with-apache-airflow.png",
     "rating": 5,
-    "review": "Everything you need to know about Airflow.",
+    "review": "The clearest walkthrough of building production DAGs I've found.",
     "url": "https://www.manning.com/books/data-pipelines-with-apache-airflow"
   },
   {
@@ -56,7 +56,7 @@
     "genre": "Data",
     "cover": "/bilder/books/snowflake-data-engineering.png",
     "rating": 4,
-    "review": "Everything you need to know for data engineering on Snowflake.",
+    "review": "Practical Snowflake-native patterns for tasks, streams, and pipeline design.",
     "url": "https://www.manning.com/books/snowflake-data-engineering"
   },
   {
