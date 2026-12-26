@@ -58,5 +58,15 @@
     "rating": 4,
     "review": "Everything you need to know for data engineering on Snowflake.",
     "url": "https://www.manning.com/books/snowflake-data-engineering"
+  },
+  {
+    "slug": "a-philosophy-of-software-design",
+    "title": "A Philosophy of Software Design",
+    "author": "John Ousterhout",
+    "genre": "Software",
+    "cover": "/bilder/books/a-philosophy-of-software-design.jpg",
+    "rating": 5,
+    "review": "Must read for all software engineers.",
+    "url": "https://web.stanford.edu/~ouster/cgi-bin/book.php"
   }
 ]
