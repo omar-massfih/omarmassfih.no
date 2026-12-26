@@ -1,6 +1,6 @@
 [
   {
-    "name": "Dataplatform",
+    "name": "Data Platform",
     "summary": "Oslo medallion pipeline for Bysykkel trips and open weather.",
     "description": "dlt lands and loads source manifests into Postgres; dbt builds staging, marts, and reporting tables. Airflow orchestrates ingestion and transforms.",
     "report_url": "https://superset.omarmassfih.no/superset/dashboard/bysykkel-weather/?standalone=1",
